@@ -1,4 +1,4 @@
-# Enrollment System: Beginner Guide
+# Enrollment System:  Guide
 
 A Java web app. It runs on your computer (localhost) and keeps its data in Supabase. You open it in a browser at http://localhost:8080.
 
