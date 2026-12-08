@@ -1,0 +1,14 @@
+# Compiled files and uploaded student documents: rebuilt or added locally, never committed
+out/
+uploads/
+*.class
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and archives
+.env
+*.zip
